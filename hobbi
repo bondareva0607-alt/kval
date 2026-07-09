@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Квалификация лидов — ошибки менеджеров</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+.header {
+    background: linear-gradient(135deg,#1f2937,#374151);
+    color:white;
+    padding:35px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.header h1 {
+    margin:0 0 10px;
+    font-size:32px;
+}
+
+.header p {
+    font-size:18px;
+    opacity:.9;
+}
+
+
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+
+.card {
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+
+.error {
+    border-left:6px solid #ef4444;
+}
+
+.success {
+    border-left:6px solid #22c55e;
+}
+
+.warning {
+    border-left:6px solid #f59e0b;
+}
+
+
+.title {
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+
+.badge {
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:20px;
+    background:#fee2e2;
+    color:#b91c1c;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+
+.criteria {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+
+.criterion {
+    background:#ecfdf5;
+    border-radius:14px;
+    padding:18px;
+    border:1px solid #bbf7d0;
+}
+
+
+.rank {
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background:#fff7ed;
+    padding:15px;
+    border-radius:14px;
+    margin-bottom:12px;
+}
+
+
+.number {
+    background:#f59e0b;
+    color:white;
+    width:35px;
+    height:35px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    font-weight:bold;
+}
+
+
+.check {
+    background:#111827;
+    color:white;
+    padding:25px;
+    border-radius:20px;
+}
+
+
+.check-item {
+    background:white;
+    color:#111827;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+
+.footer {
+    margin-top:25px;
+    background:#2563eb;
+    color:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    font-size:18px;
+}
+
+
+@media(max-width:600px){
+
+.container{
+    padding:15px;
+}
+
+.header h1{
+    font-size:25px;
+}
+
+.card{
+    padding:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+
+<div class="header">
+
+<h1>🚨 Ошибки при квалификации лидов</h1>
+
+<p>
+Цель: единое понимание критериев КВАЛ-лида и точная постановка статусов в CRM.
+</p>
+
+</div>
+
+
+
+<div class="grid">
+
+
+<div class="card error">
+
+<div class="badge">
+Ошибка №1
+</div>
+
+<div class="title">
+Недоквалили
+</div>
+
+
+<p>
+Самая частая ошибка при постановке статусов.
+</p>
+
+
+<p><b>Что происходит:</b></p>
+
+<ul>
+<li>Клиент заинтересован</li>
+<li>Потребность выявлена</li>
+<li>Оборудование подобрано</li>
+<li>Цена клиента устраивает</li>
+</ul>
+
+
+<p>
+❌ Но менеджер не спросил срок покупки.
+</p>
+
+
+<p>
+➡ В CRM ставится «Не квал».
+</p>
+
+
+<p>
+<b>Важно:</b> если клиент подходит под критерии, но менеджер не задал вопрос — это ошибка менеджера, а не клиента.
+</p>
+
+</div>
+
+
+
+
+<div class="card error">
+
+<div class="badge">
+Ошибка №2
+</div>
+
+<div class="title">
+Решение "по ощущениям"
+</div>
+
+
+<p>
+Статус нельзя определять по впечатлению от разговора.
+</p>
+
+
+<div class="criterion">
+
+❌ «Хорошо поговорили — значит квал»
+
+</div>
+
+<br>
+
+<div class="criterion">
+
+❌ «Не договорились — значит не квал»
+
+</div>
+
+
+<p>
+Статус определяется только по критериям квалификации.
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card success" style="margin-top:25px;">
+
+
+<div class="title">
+✅ Критерии КВАЛ-лида
+</div>
+
+
+<div class="criteria">
+
+
+<div class="criterion">
+✅ Есть интерес к копчению
+</div>
+
+
+<div class="criterion">
+✅ Выявлена потребность и презентовано подходящее оборудование
+</div>
+
+
+<div class="criterion">
+✅ Понятен срок покупки — до 6 месяцев
+</div>
+
+
+<div class="criterion">
+✅ Понятен бюджет и отношение клиента к стоимости
+</div>
+
+
+</div>
+
+
+<p style="margin-top:20px">
+
+💡 Адекватный бюджет — это не обязательно наличие всей суммы сейчас.
+Если клиент спокойно воспринимает стоимость и рассматривает варианты оплаты — критерий выполнен.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card warning" style="margin-top:25px;">
+
+
+<div class="title">
+📈 Что чаще всего забывают менеджеры
+</div>
+
+
+<div class="rank">
+
+<div class="number">1</div>
+
+<div>
+<b>Срок покупки</b><br>
+Самый частый пропуск.<br>
+Вопрос: «Когда планируете приобретение?»
+</div>
+
+</div>
+
+
+<div class="rank">
+
+<div class="number">2</div>
+
+<div>
+<b>Обсуждение бюджета</b><br>
+Не бойтесь говорить о стоимости.<br>
+Рассрочка и варианты оплаты тоже учитываются.
+</div>
+
+</div>
+
+
+
+<div class="rank">
+
+<div class="number">3</div>
+
+<div>
+<b>Фиксация информации в CRM</b><br>
+Заполняем чек-боксы:<br>
+Тип копчения • Бюджет • Опыт • Цель
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="check">
+
+
+<h2>
+💡 Перед постановкой статуса проверь себя
+</h2>
+
+
+<div class="check-item">
+✔ Клиент заинтересован в копчении?
+</div>
+
+
+<div class="check-item">
+✔ Я понял его задачу и предложил подходящее оборудование?
+</div>
+
+
+<div class="check-item">
+✔ Я понимаю, когда он планирует покупку?
+</div>
+
+
+<div class="check-item">
+✔ Понятен бюджет или отношение клиента к стоимости?
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="footer">
+
+Если все ответы «Да» → ставим КВАЛ.
+
+<br><br>
+
+Если чего-то не хватает — сначала проверь:
+клиент не подходит или я просто не задал нужный вопрос?
+
+</div>
+
+
+
+
+</div>
+
+</body>
+</html>
